@@ -62,7 +62,7 @@ Configure no serviço as variáveis `AdminAccess__Token`, `AdminAccess__Login` e
 
 ### Rodar localmente
 
-Primeiro entre na pasta raiz do projeto. Os comandos abaixo precisam ser executados dentro desta.
+Primeiro entre na pasta raiz do projeto. Os comandos abaixo precisam ser executados dentro dela.
 
 Depois, no primeiro terminal, suba a API:
 
